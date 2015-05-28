@@ -1,0 +1,1 @@
+Botten kan ta ut Author, text och titel.
